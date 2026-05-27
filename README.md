@@ -1,5 +1,5 @@
 # ProductService
-ProductService is a Roblox module which handles Robux purchases and has functionality to gift gamepasses and developer products to other players. Client and Server is included.
+ProductService is a Roblox module which handles Robux purchases and has functionality to gift gamepasses and developer products in real-time to other players through datastores and MessagingService. Client and Server is included.
 Everything including UI is included out of the box, you just have to add your own product IDs.
 
 # Usage
