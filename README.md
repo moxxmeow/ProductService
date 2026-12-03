@@ -93,3 +93,7 @@ local module = {
 
 return module
 ```
+
+### Dependencies:
+# GlobalMessagingServer (proprietary, will be published at some point)
+# ProfileService + ReplicaService
